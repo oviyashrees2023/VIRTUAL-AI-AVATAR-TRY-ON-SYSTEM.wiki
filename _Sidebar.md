@@ -10,4 +10,4 @@
 - [Folder Structure](../../wiki/Folder-Structure)
 - [Troubleshooting](../../wiki/Troubleshooting)
 - [Future Improvements](../../wiki/Future-Improvements)
-- [System Preview](../../wiki/System-Preview-(Screenshots))
+- [System Preview (Screenshots)](../../wiki/System-Preview-(Screenshots))
