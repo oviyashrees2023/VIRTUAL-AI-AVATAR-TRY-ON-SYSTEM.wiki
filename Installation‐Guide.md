@@ -52,11 +52,13 @@ python app.py
 ---
 
 # Run Frontend
-
+```bash
+cd frontend
+python -m http.server 5500 
+```
 Open:
 
 ```text
-frontend/main.html
+http://localhost:5500/main.html
 ```
-
-using Live Server.
+In Browser
