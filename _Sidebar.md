@@ -1,7 +1,7 @@
 # Wiki Navigation
 
 - [Home](../../wiki)
-- [Project Overview](../../wiki/Project-Overview)
+- [Project Overview](../../wiki/Project‐Overview)
 - [System Architecture](../../wiki/System-Architecture)
 - [Installation Guide](../../wiki/Installation-Guide)
 - [Machine Learning Pipeline](../../wiki/Machine-Learning-Pipeline)
