@@ -10,4 +10,4 @@
 - [[Folder-Structure]]
 - [[Troubleshooting]]
 - [[Future-Improvements]]
-- [[System Preview]]
+- [[System Preview (Screenshots)]]
